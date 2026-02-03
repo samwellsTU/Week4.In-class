@@ -24,12 +24,12 @@ let lfo = new OscillatorNode(mySuperSpecialAudioContext);
 lfo.frequency.value = 0.1;
 
 let lfoGain = new GainNode(mySuperSpecialAudioContext);
-lfoGain.gain.value = 0.25;
+lfoGain.gain.value = 0.0001;
 
 //-------------comb filter---------------------------
 
 let delay = new DelayNode(mySuperSpecialAudioContext);
-delay.delayTime.value = 0.5;
+delay.delayTime.value = 1 / tonic;
 
 let feedback = new GainNode(mySuperSpecialAudioContext);
 feedback.gain.value = 0.999;
